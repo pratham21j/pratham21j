@@ -11,7 +11,9 @@
 <a href="https://leetcode.com/u/pratham21j/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-
+<a href="https://www.geeksforgeeks.org/profile/prathamje96g?tab=activity">
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=pratham21j&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
