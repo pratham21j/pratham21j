@@ -159,6 +159,10 @@ I'm always interested in connecting with developers, learning new technologies, 
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
+<a href="https://www.geeksforgeeks.org/profile/prathamje96g?tab=activity">
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
+
 <br/><br/>
 
 ### 💻 Code. Learn. Build. Repeat. 🚀
