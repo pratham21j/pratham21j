@@ -1,20 +1,20 @@
 <div align="center">
 
-# Hi, I'm Pratham Jain 👋
-
-### Aspiring Software Engineer | C++ | Python | Full Stack Development
-
-Building projects, solving problems, and learning how software works under the hood.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Pratham%20Jain&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Engineer&descAlignY=55&descSize=18"/>
 
 <a href="https://github.com/pratham21j">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/prathamjdev/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://leetcode.com/u/pratham21j/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=pratham21j&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 
 </div>
 
@@ -22,67 +22,88 @@ Building projects, solving problems, and learning how software works under the h
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science Engineering student pursuing B.Tech (2023–2027) at HMR Institute of Technology and Management.
+Hey! I'm **Pratham Jain**, a Computer Science Engineering student pursuing B.Tech (2023–2027) at HMR Institute of Technology and Management, Delhi.
 
+I'm passionate about software development, problem-solving, and building practical applications.
+
+- 🎓 B.Tech Computer Science Engineering | 2027
+- 💻 Interested in Software Development and Backend Engineering.
 - 🔭 Currently working on **Text-to-SQL with Clarification Engine**.
 - 🌱 Learning Data Structures & Algorithms and System Design.
-- 💻 Interested in Software Development, Backend Engineering and AI-powered applications.
-- 🎯 Focused on strengthening problem-solving and development skills.
-- 📍 Based in Delhi, India.
+- 🧠 Exploring AI-powered applications and LLM integration.
+- 🎯 Focused on becoming a skilled Software Engineer.
+- 📍 Delhi, India.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+### Programming Languages
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cpp,python,javascript&theme=dark"/>
+</p>
 
-**Frontend Development**
+### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark"/>
+</p>
 
-**Tools & Technologies**
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### Database & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode&theme=dark"/>
+</p>
+
+### Other Skills
+
+<p align="left">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/DSA-00599C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/System%20Design-444444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM%20Integration-8A2BE2?style=for-the-badge"/>
+</p>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### Text-to-SQL with Clarification Engine
+### 1. Text-to-SQL with Clarification Engine
 
 An application that converts natural language questions into SQL queries and retrieves results from a database.
 
-**Key Features**
-- Natural language to SQL generation.
-- Interactive clarification engine for ambiguous questions.
-- Database schema understanding.
-- SQL validation before execution.
-- Query result display and CSV export.
+**Key Features:**
 
-**Tech Stack:** Python | SQLite | LLM APIs | SQLGlot | Tkinter
+- 🧠 Natural Language to SQL generation.
+- 💬 Interactive clarification engine for ambiguous queries.
+- 🔍 Database schema understanding.
+- 🛡️ SQL validation before execution.
+- 📊 Query result display.
+- 📁 Export query results to CSV.
 
-[View Project →](https://github.com/pratham21j/text-to-sql-with-clarification-engine)
+**Tech Stack:**
+
+`Python` `SQLite` `LLM APIs` `SQLGlot` `Tkinter`
+
+<div align="left">
+
+<a href="https://github.com/pratham21j/text-to-sql-with-clarification-engine">
+<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 ## 📚 Currently Learning
 
-- Data Structures & Algorithms (C++)
-- Object-Oriented Programming
-- System Design Fundamentals
-- Backend Development
-- Database Management Systems
+- 📌 Data Structures & Algorithms (C++)
+- 📌 Object-Oriented Programming
+- 📌 System Design Fundamentals
+- 📌 Backend Development
+- 📌 Database Management Systems
+- 📌 Problem Solving
 
 ---
 
@@ -90,19 +111,29 @@ An application that converts natural language questions into SQL queries and ret
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pratham21j&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pratham21j&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratham21j&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratham21j&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🔥 Contribution Streak
+## 🔥 GitHub Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=pratham21j&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=pratham21j&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
 
 </div>
 
@@ -110,14 +141,26 @@ An application that converts natural language questions into SQL queries and ret
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning new technologies, and exploring software engineering opportunities.
-
-- LinkedIn: https://www.linkedin.com/in/prathamjdev/
-- GitHub: https://github.com/pratham21j
-- LeetCode: https://leetcode.com/u/pratham21j/
+I'm always interested in connecting with developers, learning new technologies, discussing ideas, and exploring software engineering opportunities.
 
 <div align="center">
 
-### Code. Learn. Build. Repeat. 🚀
+<a href="https://www.linkedin.com/in/prathamjdev/">
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/pratham21j">
+<img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/pratham21j/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+### 💻 Code. Learn. Build. Repeat. 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer"/>
 
 </div>
